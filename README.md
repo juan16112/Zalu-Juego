@@ -21,8 +21,3 @@ Controlas a **Zalu**, un joven lobo marino curioso que recorre **Bahía Volcáni
 - `Source/Scripts_UE5/`: Scripts Python de automatización y ensamblado para Unreal Editor.
 - `Content/Galapagos/`: Assets importados y mapa jugable principal `Maps/Lvl_BahiaVolcanica.umap`.
 - `Docs/index.html` y `Docs/demo_zalu_1024x768.mp4`: Sitio web de documentación y video demostrativo (`1024 × 768 px`, MP4) preparados para **GitHub Pages**.
-
-## Publicación en GitHub Pages
-1. Sube el repositorio a GitHub (el archivo `.gitignore` ya excluye `Binaries/`, `Intermediate/`, `DerivedDataCache/` y `Saved/`).
-2. Renombra la carpeta `Docs/` a **`docs/`** (en minúsculas) para que GitHub Pages la detecte automáticamente.
-3. En tu repositorio de GitHub ve a **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `/docs` → Save**.
