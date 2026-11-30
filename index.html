@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mareas de Galápagos — El Viaje de Zalu | Ministerio de Turismo del Ecuador</title>
+  <meta name="description" content="Prototipo de videojuego promocional 3D de las Islas Galápagos desarrollado en Blender 5.3 y Unreal Engine 5.8 (C++) para el Ministerio de Turismo del Ecuador." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#inicio"><span class="brand-dot"></span> Mareas de Galápagos: El Viaje de Zalu</a>
+      <nav class="nav-links">
+        <a href="#conceptualizacion">1. Concepto</a>
+        <a href="#personaje">2. Personaje 3D</a>
+        <a href="#entorno">3. Entorno 3D</a>
+        <a href="#proceso">4. Proceso</a>
+        <a href="#video">5. Video Demo</a>
+        <a href="#mecanicas">6. Mecánicas</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio" style="max-width:none;">
+    <div class="hero-inner">
+      <div>
+        <div class="badges">
+          <span class="badge badge-client">Cliente: Ministerio de Turismo del Ecuador</span>
+          <span class="badge">Blender 5.3 · Modelado &amp; Rig</span>
+          <span class="badge">Unreal Engine 5.8 · C++</span>
+        </div>
+        <h1>Mareas de Galápagos:<br/>El Viaje de Zalu</h1>
+        <p>
+          Prototipo de videojuego promocional 3D diseñado para difundir la biodiversidad, los paisajes volcánicos y la
+          conservación marina de las <strong>Islas Galápagos</strong> a través de <strong>Zalu</strong>, un joven lobo marino
+          que explora <em>Bahía Volcánica</em>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#video">Ver Video Demo (1024 × 768)</a>
+          <a class="btn btn-secondary" href="#proceso">Ver Proceso de Desarrollo</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="media/gameplay_sendero.png" alt="Zalu recorriendo el sendero volcánico de Bahía Volcánica en Unreal Engine 5.8" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. CONCEPTUALIZACIÓN Y DESCRIPCIÓN -->
+  <section id="conceptualizacion">
+    <span class="sec-kicker">Apartado 1</span>
+    <h2 class="sec-title">Conceptualización y Descripción del Videojuego</h2>
+    <p class="sec-sub">
+      Desarrollado como prototipo promocional para el <strong>Ministerio de Turismo del Ecuador</strong>, el videojuego invita a
+      explorar una bahía volcánica viva en tercera persona, combinando diversión accesible, educación ambiental y fichas
+      turísticas sobre flora y fauna emblemática del archipiélago.
+    </p>
+
+    <div class="grid-2">
+      <div class="card">
+        <span class="tag tag-sand">Ficha del Protagonista</span>
+        <h3>¿Quién es Zalu?</h3>
+        <div class="profile-dl">
+          <div class="profile-row">
+            <strong>Especie representativa</strong>
+            <span>Lobo marino de Galápagos (<em>Zalophus wollebaeki</em>), una de las especies más carismáticas y reconocibles del archipiélago.</span>
+          </div>
+          <div class="profile-row">
+            <strong>Nombre y personalidad</strong>
+            <span><strong>Zalu</strong> es un joven lobo marino curioso, alegre, juguetón y protector del ecosistema costero.</span>
+          </div>
+          <div class="profile-row">
+            <strong>Habilidades</strong>
+            <span>Caminata ágil sobre arena y roca volcánica, salto corto, deslizamiento rápido sobre agua somera turquesa y ladrido expresivo para activar hitos naturales.</span>
+          </div>
+          <div class="profile-row">
+            <strong>Objetivo principal</strong>
+            <span>Recorrer <em>Bahía Volcánica</em> limpiando residuos plásticos de la playa, descubriendo 7 fichas turísticas de especies endémicas y reencontrándose con su colonia en la meseta mirador.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <span class="tag tag-turq">Dirección Artística &amp; Concept Art</span>
+        <h3>Estilo Visual y Paleta Galápagos</h3>
+        <p>
+          Se adoptó un estilo <strong>3D estilizado (low/mid-poly limpio)</strong>, luminoso y amigable, con siluetas legibles y
+          colores vibrantes inspirados en las costas ecuatorianas: arena clara, agua turquesa cristalina, basalto volcánico y vegetación endémica.
+        </p>
+        <div class="swatches">
+          <span class="swatch"><i style="background:#7A4E33"></i>Zalu #7A4E33</span>
+          <span class="swatch"><i style="background:#C9A47E"></i>Pecho #C9A47E</span>
+          <span class="swatch"><i style="background:#3F281C"></i>Aletas #3F281C</span>
+          <span class="swatch"><i style="background:#F3E7D3"></i>Arena #F3E7D3</span>
+          <span class="swatch"><i style="background:#25C6C9"></i>Turquesa #25C6C9</span>
+          <span class="swatch"><i style="background:#33353A"></i>Basalto #33353A</span>
+          <span class="swatch"><i style="background:#4B8B3B"></i>Flora #4B8B3B</span>
+        </div>
+        <div class="grid-2" style="margin-top:1.1rem; gap:0.8rem;">
+          <img src="media/concepto_aereo.jpeg" alt="Arte conceptual aéreo de Bahía Volcánica" style="width:100%; height:135px; object-fit:cover; border-radius:12px;" />
+          <img src="media/concepto_escenario.jpeg" alt="Arte conceptual de poza, muelle y acantilado" style="width:100%; height:135px; object-fit:cover; border-radius:12px;" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DISEÑO Y RENDERS DEL PERSONAJE 3D -->
+  <section id="personaje">
+    <span class="sec-kicker">Apartado 2</span>
+    <h2 class="sec-title">Diseño y Renders del Personaje 3D (Zalu)</h2>
+    <p class="sec-sub">
+      Modelado en <strong>Blender 5.3</strong> partiendo de la hoja de personaje: cuerpo orgánico con aletas integradas sin
+      costuras, ojos y hocico expresivos, texturas PBR 2K horneadas (<code>BaseColor</code>, <code>Normal</code> y
+      <code>Roughness</code>), esqueleto de <strong>27 huesos</strong> y <strong>5 animaciones</strong> a 30 FPS
+      (<code>Idle</code>, <code>Walk</code>, <code>Jump</code>, <code>Slide</code> y <code>Bark</code>).
+    </p>
+
+    <div class="grid-4">
+      <figure class="gallery-card contain">
+        <img src="media/hoja_personaje.jpeg" alt="Hoja de diseño 2D de Zalu" />
+        <figcaption><strong>Hoja de Personaje:</strong> vistas ortográficas, proporciones amigables y expresiones base.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_zalu_3q.png" alt="Render 3D 3/4 de Zalu en Blender" />
+        <figcaption><strong>Render 3D (Vista 3/4):</strong> malla final con degradado de pecho y texturas PBR 2K horneadas.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_zalu_side.png" alt="Render 3D lateral de Zalu en Blender" />
+        <figcaption><strong>Render 3D (Perfil):</strong> silueta estilizada con pivote en la base listo para Unreal Engine 5.8.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_zalu_bark.png" alt="Render 3D de Zalu en pose de ladrido" />
+        <figcaption><strong>Pose de Animación (Bark):</strong> expresión dinámica usada al ladrar (<code>F</code>) en los hitos.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 3. MODELADO Y RENDERS DEL ENTORNO -->
+  <section id="entorno">
+    <span class="sec-kicker">Apartado 3</span>
+    <h2 class="sec-title">Modelado y Renders del Entorno, Flora y Fauna</h2>
+    <p class="sec-sub">
+      Escenario continuo en <strong>"S" y espiral ascendente (~102 × 68 m)</strong> modelado proceduralmente en Blender 5.3 con
+      textura pintada de terreno <code>2048 × 2048</code>, océano turquesa con caustics <code>1024 × 1024</code>, acantilados
+      volcánicos de fondo y <strong>4 paquetes modulares</strong> (28 assets 3D + 4 especies de fauna con rig y animación).
+    </p>
+
+    <div class="grid-2" style="margin-bottom:1.45rem;">
+      <figure class="gallery-card tall">
+        <img src="media/render_entorno_aereo.png" alt="Render aéreo 3D de Bahía Volcánica en Blender" />
+        <figcaption><strong>Render Aéreo 3D — Bahía Volcánica (~102 × 68 m):</strong> playa en media luna, poza turquesa en herradura, istmo de basalto, colina con terrazas volcánicas y meseta mirador.</figcaption>
+      </figure>
+      <div class="card" style="display:flex; flex-direction:column; justify-content:center; gap:0.85rem;">
+        <span class="tag tag-flora">Diseño de Nivel en 3 Zonas</span>
+        <h3>Recorrido Progresivo de Bahía Volcánica</h3>
+        <ul>
+          <li><strong>Zona 1 — Playa y Poza Cristalina:</strong> arena clara con palmeras, 14 mangles rojos, muelle de madera, gran poza turquesa de deslizamiento, 10 residuos plásticos y 3 boyas empujables.</li>
+          <li><strong>Zona 2 — Sendero de Lava y Cactus:</strong> 2 escaleras de piedra volcánica, 18 barandas de cuerda, acantilados de basalto, 18 cactus endémicos, 2 hitos de caracola e Iguana Marina + Tortuga Gigante.</li>
+          <li><strong>Zona 3 — Mirador y Colonia Final:</strong> meseta elevada a +6.8 m con vista al océano y acantilados lejanos, donde 4 lobos marinos descansan sobre rocas planas junto al Hito Final.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-4">
+      <figure class="gallery-card">
+        <img src="media/render_pack_flora.png" alt="Render 3D Pack 1 Flora de Galápagos" />
+        <figcaption><strong>Pack 1 — Flora (9 assets):</strong> Mangle Rojo, Cactus Opuntia, Cactus Candelabro, palmeras y arbustos.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_pack_rocas.png" alt="Render 3D Pack 2 Rocas y Estructuras" />
+        <figcaption><strong>Pack 2 — Rocas y Estructuras (8 assets):</strong> basaltos, escalera de lava, muelle, baranda y letreros.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_pack_props.png" alt="Render 3D Pack 3 Props Interactivos" />
+        <figcaption><strong>Pack 3 — Props (7 assets):</strong> botellas, latas, bolsas, boyas empujables, contenedor eco e hito de caracola.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/render_pack_fauna.png" alt="Render 3D Pack 4 Fauna Animada de Galápagos" />
+        <figcaption><strong>Pack 4 — Fauna Animada (4 especies):</strong> Iguana Marina, Cangrejo Zayapa, Piquero de Patas Azules y Tortuga Gigante.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4. PROCESO DE DESARROLLO EN BLENDER Y UNREAL ENGINE -->
+  <section id="proceso">
+    <span class="sec-kicker">Apartado 4</span>
+    <h2 class="sec-title">Proceso de Desarrollo en Blender y Unreal Engine</h2>
+    <p class="sec-sub">
+      Evidencia visual del flujo completo: rigging y horneado en <strong>Blender 5.3</strong>, máquina de estados y
+      <code>AnimGraph</code> en <strong>Unreal Engine 5.8</strong>, ensamblado de colisiones/actores y resultado final en ejecución.
+    </p>
+
+    <div class="grid-4">
+      <figure class="gallery-card">
+        <img src="media/proceso_blender_rig.png" alt="Rigging de 27 huesos de Zalu en Blender 5.3" />
+        <figcaption><strong>Blender 5.3 — Rigging:</strong> armadura de 27 huesos (columna, cabeza, mandíbula y aletas) con vista X-Ray.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/proceso_ue5_statemachine.png" alt="Máquina de estados Locomotion en ABP_Zalu" />
+        <figcaption><strong>UE 5.8 — Máquina de Estados:</strong> transiciones <code>Idle</code>, <code>Walk</code>, <code>Jump</code> y <code>Slide</code> en <code>ABP_Zalu</code>.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/proceso_ue5_animgraph.jpg" alt="AnimGraph con DefaultSlot en ABP_Zalu" />
+        <figcaption><strong>UE 5.8 — AnimGraph:</strong> integración de <code>Locomotion</code> con <code>Slot 'DefaultSlot'</code> para el Montage de ladrido.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/proceso_ue5_editor.png" alt="Ensamblado de Lvl_BahiaVolcanica en Unreal Editor" />
+        <figcaption><strong>UE 5.8 — Ensamblado del Nivel:</strong> configuración de colisiones, triggers de poza y ~175 actores en el Esquematizador.</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="sub-heading">Resultados Finales en Ejecución (Play In Editor)</h3>
+    <div class="grid-3">
+      <figure class="gallery-card">
+        <img src="media/gameplay_playa.png" alt="Gameplay Zona 1 Playa con Zalu y Cangrejo Zayapa" />
+        <figcaption><strong>Zona 1 — Playa:</strong> interacción de limpieza (<code>E</code>), Cangrejo Zayapa animado y ficha educativa automática.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/gameplay_sendero.png" alt="Gameplay Zona 2 Sendero Volcánico con Iguana Marina" />
+        <figcaption><strong>Zona 2 — Sendero de Basalto:</strong> recorrido entre acantilados, barandas, mangles, Iguana Marina y cactus.</figcaption>
+      </figure>
+      <figure class="gallery-card">
+        <img src="media/gameplay_colonia.png" alt="Gameplay Zona 3 Colonia Final de Lobos Marinos" />
+        <figcaption><strong>Zona 3 — Colonia Final:</strong> reencuentro en la meseta mirador, acantilado lejano y banner de victoria.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5. VIDEO DEMOSTRATIVO -->
+  <section id="video">
+    <span class="sec-kicker">Apartado 5</span>
+    <h2 class="sec-title">Video Demostrativo del Videojuego (1024 × 768 px)</h2>
+    <p class="sec-sub">
+      Captura real en tiempo real dentro de Unreal Engine 5.8 evidenciando a Zalu, las 3 zonas de <em>Bahía Volcánica</em>,
+      el deslizamiento en agua turquesa animada, las interacciones ecológicas, las fichas educativas y la llegada a la colonia.
+    </p>
+    <div class="video-wrap">
+      <video controls preload="metadata" poster="media/gameplay_colonia.png">
+        <source src="demo_zalu_1024x768.mp4" type="video/mp4" />
+        Tu navegador no soporta la reproducción de video MP4 HTML5.
+      </video>
+      <p class="video-caption">
+        <strong>Especificaciones verificadas:</strong> Resolución <code>1024 × 768 px</code> (4:3) · Formato <code>MP4 (H.264 + AAC)</code> · 13.14 MB.
+      </p>
+    </div>
+  </section>
+
+  <!-- 6. MECÁNICAS Y FUNCIONALIDADES IMPLEMENTADAS -->
+  <section id="mecanicas">
+    <span class="sec-kicker">Apartado 6</span>
+    <h2 class="sec-title">Mecánicas y Funcionalidades Implementadas (C++ UE 5.8)</h2>
+    <p class="sec-sub">
+      Toda la jugabilidad y la interfaz fueron programadas en <strong>C++ nativo de Unreal Engine 5.8</strong> con soporte de
+      Blueprints ligeros y 7 efectos de audio estilizados (ambiente costero, ladrido, splash, recolección, fichas, hitos y victoria).
+    </p>
+
+    <div class="grid-4">
+      <div class="card">
+        <span class="tag tag-turq">Movimiento</span>
+        <h3>Locomoción y Deslizamiento</h3>
+        <p>
+          Implementado en <code>AZaluCharacter</code> y <code>AShallowWaterZone</code>: caminata en tierra, salto corto y cambio
+          automático de velocidad/fricción para deslizarse velozmente sobre la poza turquesa con sonido <em>splash</em>.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag tag-flora">Exploración</span>
+        <h3>Fichas Turísticas Automáticas</h3>
+        <p>
+          Mediante <code>AZaluDiscoverableActor</code> y <code>USphereComponent</code>: al acercarse a flora, fauna o miradores
+          se despliega automáticamente una ficha educativa en el HUD (<code>UZaluHUDWidget</code>) con dato científico y ecológico.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag tag-sand">Interacción</span>
+        <h3>Limpieza, Boyas y Ladrido</h3>
+        <p>
+          Interfaz común <code>IZaluInteractableInterface</code>: recolección de 10 residuos plásticos con <code>E</code>,
+          empuje físico de 3 boyas marinas (<code>AZaluPushableBuoy</code>) y ladrido radial con <code>F</code>.
+        </p>
+      </div>
+      <div class="card">
+        <span class="tag tag-dark">Desafíos</span>
+        <h3>Progreso y Meta Final</h3>
+        <p>
+          <code>AZaluGameMode</code> contabiliza en vivo residuos (0/10), especies descubiertas (0/7) e hitos activados (0/3),
+          culminando al ladrar en la Colonia de Lobos Marinos con fanfarria y banner de victoria.
+        </p>
+      </div>
+    </div>
+
+    <div class="controls-grid">
+      <div class="ctrl"><span class="kbd">W A S D</span><span>Caminar y ascender el sendero</span></div>
+      <div class="ctrl"><span class="kbd">Mouse</span><span>Cámara orbital en 3.ª persona</span></div>
+      <div class="ctrl"><span class="kbd">Espacio</span><span>Salto corto sobre arena y lava</span></div>
+      <div class="ctrl"><span class="kbd">Poza Turquesa</span><span>Deslizamiento rápido + <em>splash</em></span></div>
+      <div class="ctrl"><span class="kbd">E</span><span>Recolectar residuos plásticos</span></div>
+      <div class="ctrl"><span class="kbd">F</span><span>Ladrar en hitos y colonia final</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Mareas de Galápagos — El Viaje de Zalu</strong> · Prototipo Promocional para el Ministerio de Turismo del Ecuador</p>
+    <p>Desarrollado con Blender 5.3, Unreal Engine 5.8 (C++) y publicado en GitHub Pages</p>
+  </footer>
+
+</body>
+</html>
